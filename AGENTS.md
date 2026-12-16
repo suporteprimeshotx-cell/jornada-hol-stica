@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Jornada Holística landing page
+
+- Keep the landing page content and section components in `src/components/jornada/`; the index route owns only metadata and page composition so route files stay small.
+- Preserve the original `formacaojornadaholistica.com` asset, video, checkout, support, and legal URLs; they are the production content and destinations supplied by the reference page.
+- Keep the four module carousels independent, with 1000 ms autoplay, arrow navigation, a visible pause control, and reduced-motion support to match the source while keeping the motion controllable.

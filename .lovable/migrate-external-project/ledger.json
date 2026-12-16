@@ -1,0 +1,19 @@
+{
+  "source": "https://formacaojornadaholistica.com/",
+  "capabilities": [
+    {"capability":"code","source":"Published WordPress/Elementor landing page","outcome":"Rebuild locally as a React page with matching sections and responsive styling","status":"in_progress","next_action":"Implement and visually verify all regions"},
+    {"capability":"schema","source":"No database-backed feature detected on the public page","outcome":"Not required","status":"verified","next_action":"None"},
+    {"capability":"records","source":"All public content is present in the rendered page","outcome":"Preserve source copy and original asset URLs","status":"in_progress","next_action":"Audit content against extracted evidence"},
+    {"capability":"auth identities","source":"No sign-in or membership feature detected on the public page","outcome":"Not required","status":"verified","next_action":"None"},
+    {"capability":"authorization","source":"No private area detected on the public page","outcome":"Not required","status":"verified","next_action":"None"},
+    {"capability":"uploaded file bytes","source":"WordPress image assets","outcome":"Render original assets from their source URLs","status":"in_progress","next_action":"Verify all images load"},
+    {"capability":"external providers","source":"YouTube videos gc0hjmEas1E and 7z4u9Nx2gzg; Hotmart checkout; WhatsApp; WebHoje links","outcome":"Preserve original providers and destinations","status":"in_progress","next_action":"Exercise video and outbound-link behavior"},
+    {"capability":"public endpoints","source":"No public API endpoint detected","outcome":"Not required","status":"verified","next_action":"None"},
+    {"capability":"callbacks","source":"No OAuth callback detected","outcome":"Not required","status":"verified","next_action":"None"},
+    {"capability":"webhooks","source":"No webhook detected","outcome":"Not required","status":"verified","next_action":"None"},
+    {"capability":"schedules","source":"Four module carousels autoplay every 1000 ms with arrows and pause on interaction","outcome":"Recreate client-side autoplay and navigation","status":"in_progress","next_action":"Verify autoplay and arrow controls"},
+    {"capability":"secrets","source":"No secret required for public page capabilities","outcome":"Not required","status":"verified","next_action":"None"},
+    {"capability":"cutover","source":"External checkout, support, legal and product links","outcome":"Keep original external URLs","status":"in_progress","next_action":"Audit link destinations"},
+    {"capability":"verification","source":"Desktop reference captures and rendered DOM","outcome":"Compare local desktop/mobile rendering and interactions","status":"pending","next_action":"Run browser checks after implementation"}
+  ]
+}
